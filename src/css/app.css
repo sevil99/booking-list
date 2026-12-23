@@ -1,0 +1,59 @@
+body {
+  font-size: 15px;
+}
+
+body.body--light {
+  background: #faf6f2;
+  color: #382823;
+}
+
+body.body--light .booking-drawer {
+  background: #f5ebe4;
+}
+
+body.body--light .drawer-link-active {
+  background: #eedcd1;
+  color: #78382e;
+}
+
+body.body--dark .drawer-link-active {
+  background: #482e27;
+  color: #ffd1bc;
+}
+
+.page-content {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.q-page .text-h5 {
+  font-size: clamp(26px, 3vw, 28px);
+  line-height: 1.25;
+}
+
+.q-card .text-h6 {
+  font-size: 22px;
+}
+
+.q-card .text-subtitle1 {
+  font-size: 18px;
+}
+
+.q-btn,
+.q-field__native,
+.q-field__input,
+.q-field__label {
+  font-size: 15px;
+}
+
+.q-table thead th {
+  font-size: 14px;
+}
+
+.q-table tbody td {
+  font-size: 15px;
+}
+
+body.body--dark {
+  color-scheme: dark;
+}
